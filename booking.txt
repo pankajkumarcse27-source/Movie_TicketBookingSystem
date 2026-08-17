@@ -1,0 +1,1 @@
+Booking ID: 1002 | Customer: XYZ | Movie: Avatar | Room: 3 | Ticket No: 78 | Price: Rs. 300.0
