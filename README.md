@@ -1,17 +1,16 @@
-# Movie Ticket Booking System
+ Movie Ticket Booking System
 
 A simple console-based movie ticket booking system made in Java.
 
-## Features
+ Features
 
-* Add, update, delete and view movies
+* Add,delete and view movies
 * Book movie tickets
 * View booking details
-* CRUD operations
 * File handling for data storage
 * Exception handling for invalid input
 
-## Tech Used
+ Tech Used
 
 * Java
 * OOP
@@ -19,4 +18,3 @@ A simple console-based movie ticket booking system made in Java.
 * Exception Handling
 * File Handling
 
-#
